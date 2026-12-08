@@ -1,5 +1,12 @@
 # xinetd Cookbook CHANGELOG
 
+## [4.0.1](https://github.com/sous-chefs/xinetd/compare/v4.0.0...v4.0.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **ci:** grant PR title validation access ([1e08081](https://github.com/sous-chefs/xinetd/commit/1e080811310481c31d5ed3b4374ef603e2afaef9))
+
 ## [4.0.0](https://github.com/sous-chefs/xinetd/compare/v3.0.0...v4.0.0) (2026-06-29)
 
 
